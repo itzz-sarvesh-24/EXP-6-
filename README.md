@@ -1,68 +1,3 @@
-Ishwarya-Murugesan
-EXP-6
-Repository navigation
-Code
-Pull requests
-Agents
-Actions
-Projects
-Security and quality
-Insights
-Files
-Go to file
-t
-T
-README.md
-exp6.pdf
-You’re making changes in a project you don’t have write access to. Submitting a change will write it to a new branch in your fork itzz-sarvesh-24/EXP-6-, so you can send a pull request.
-EXP-6
-/
-README.md
-in
-main
-
-Edit
-
-Preview
-Indent mode
-
-Spaces
-Indent size
-
-2
-Line wrap mode
-
-Soft wrap
-Editing README.md file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
 # EXP-6
 EXP No. :6 			CHARACTERISTICS M OF LVDT
 AIM:To measure output voltage w.r.t the displacement of the core on the LVDT kit and
@@ -83,6 +18,8 @@ I. Connect the multimeter at the output of kit..
 
 
 OBSERVATION TABLE
+<img width="934" height="527" alt="image" src="https://github.com/user-attachments/assets/d029d8b3-c6b5-49e2-b313-594263d2f456" />
+<img width="600" height="856" alt="image" src="https://github.com/user-attachments/assets/a0743c97-2fd0-4e5f-9ac0-d9a01fb25b9a" />
 
 PRECAUTION: -
 1. The values on the multimeter should be carefully noted.
@@ -91,7 +28,3 @@ PRECAUTION: -
 4. To check the power supply, it should be 220+!- 10% 50Hz to avoid voltage hazard.
 
 RESULT: - LVDT was studied well and graph of displacement was linear for a particular range.
-
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
